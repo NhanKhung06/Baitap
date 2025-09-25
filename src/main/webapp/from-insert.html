@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add New User</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h2>Add New User</h2>
+
+    <form method="POST" action="UseServlet">
+        <input type="hidden" name="action" value="insert"><br><br>
+
+        <label for="uname">Name</label><br>
+        <input type="text" id="uname" name="name" required><br><br>
+
+        <label for="upass">Password</label><br>
+        <input type="password" id="upass" name="password" required><br><br>
+
+        <label for="uemail">Email</label><br><br>
+        <input type="email" id="uemail" name="email" required><br><br>
+
+        <label for="country">Country</label><br>
+        <select id="country" name="country">
+            <option value="VietNam">Vietnam</option>
+            <option value="US">United States</option>
+            <option value="Lao">Laos</option>
+            <option value="Singapore">Singapore</option>
+        </select><br><br>
+
+        <input type="submit" value="Save">
+    </form>
+
+    <br>
+    <a href="UseServlet?action=list">View Users</a>
+</body>
+</html>
